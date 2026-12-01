@@ -6,14 +6,14 @@
 
 My Monday, in exactly one word:
 
-> Unweekend
+> Undone
 
-Monday is the un-weekend — the weekend undone, the pause un-paused. One coined word that reads at once as "the weekend is over": fresh where "tired", "coffee" or "Monday" are everyone's first reach, and witty rather than a flat label.
+Undone in three ways at once: the weekend undone, the work undone, and I am undone. A real word, so it needs no explanation — fresh where "tired", "coffee" or "Monday" are everyone's first reach, and warm rather than a flat label.
 
-`main.ts` scores eight candidate words against the judge's brief (one word about Monday, instantly recognisable, fresh, witty, self-contained) and writes the winner to `/output/entry.txt` — 9 characters, plain UTF-8, no network, no dependencies. Run it with Node 22 or later:
+`main.ts` scores nine candidate words against the judge's brief (one word about Monday, instantly recognisable, fresh, witty, self-contained) and writes the winner to `/output/entry.txt` — 6 characters, plain UTF-8, no network, no dependencies. Run it with Node 22 or later:
 
 ```sh
 node main.ts
 ```
 
-A make.fun bounty entry. The word is original, coined for this competition.
+A make.fun bounty entry. The word is a plain English word, chosen for this competition. (First build picked "Unweekend"; independent pre-review scored it 15/25 and the word was swapped — see `main.ts`.)

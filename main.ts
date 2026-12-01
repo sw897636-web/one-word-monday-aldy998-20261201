@@ -2,10 +2,20 @@
 // Writes exactly one word summing up Monday to /output/entry.txt.
 // Deterministic: the same word on every run.
 //
-// The word: "Unweekend". Monday is the un-weekend — the weekend undone,
-// the pause un-paused. One coined word, instantly read as "the weekend is
-// over", fresh where "tired"/"coffee"/"Monday" are everyone's first reach,
-// and witty rather than a flat label. It stands alone with no explanation.
+// The word: "Undone". A real word needing no gloss, with triple resonance
+// in six letters: the weekend *undone* (reversed), *undone* (unfinished —
+// the work waiting), and *I am undone* (personal collapse). That last layer
+// supplies the wit and warmth a coined negation could not. It stays off the
+// exhausted Mond- pun axis, so freshness and a low duplicate profile
+// survive. "Unweekend describes the calendar; Undone describes the person
+// looking at it."
+//
+// Revision history: the first build picked "Unweekend" (25/25 self-scored).
+// Independent pre-review (deepseek, 2026-12-01) scored it 15/25 — "a label
+// for a state, not the state": a negation, not a feeling (C2 2/5), and it
+// needed its own pitch to land, failing "stands alone" (C5 2/5). The word
+// was swapped to "Undone" on that review; "Unweekend" stays in the table
+// below as the demoted former winner, with the review's reasons recorded.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
@@ -21,11 +31,25 @@ type Candidate = {
 
 const CANDIDATES: Candidate[] = [
   {
-    word: "Unweekend",
-    scores: [5, 5, 5, 5, 5],
+    word: "Undone",
+    scores: [5, 5, 4, 4, 5],
     reason:
-      "Monday as the un-weekend: the weekend undone in one coined word. " +
-      "Instantly read as 'the weekend is over', fresh, witty, self-contained.",
+      "Triple resonance in one real word: the weekend undone (reversed), " +
+      "undone as in unfinished (the work waiting), and 'I am undone' " +
+      "(personal collapse on Monday morning). The last layer is the feeling " +
+      "itself, not a label for a state — wit with warmth, and a dictionary " +
+      "word needs no gloss. Off the exhausted Mond- pun axis, so fresh " +
+      "with a low duplicate profile in a 2,453-entry field.",
+  },
+  {
+    word: "Unweekend",
+    scores: [4, 2, 4, 3, 2],
+    reason:
+      "DEMOTED former winner (first build, self-scored 25/25). Pre-review " +
+      "(deepseek, 2026-12-01) scored it 15/25: a negation is not a feeling " +
+      "— worst misread, 'a non-weekend' is a day off midweek — and it needs " +
+      "its own pitch to land, so it fails 'stands alone'. A label for a " +
+      "state, not the state.",
   },
   {
     word: "Snoozed",
